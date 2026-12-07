@@ -351,7 +351,7 @@ const solve = (cube, nodes) => {
 };
 
 // ---------------------------------------------------------------- the set
-const NODES = 14000000;
+const NODES = 10000000;
 for (const id of readdirSync(I).sort()) {
   const cube = Cube.fromFacelets(readFileSync(join(I, id, 'cube.txt'), 'utf8').trim());
   if (cube === null) throw new Error(`${id}/cube.txt names no cube`);
